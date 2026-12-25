@@ -8,7 +8,7 @@
 	],
 	"automerge": true,
 	"constraints": {
-		"npm": "^12.0.0"
+		"npm": "^11"
 	},
 	"lockFileMaintenance": {
 		"enabled": true,
